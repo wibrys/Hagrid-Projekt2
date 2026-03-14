@@ -1,0 +1,14 @@
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\obj\Debug\net9.0\HagridProjektTeil2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\obj\Debug\net9.0\HagridProjektTeil2.AssemblyInfoInputs.cache
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\obj\Debug\net9.0\HagridProjektTeil2.AssemblyInfo.cs
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\obj\Debug\net9.0\HagridProjektTeil2.csproj.CoreCompileInputs.cache
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\bin\Debug\net9.0\HagridProjektTeil2.exe
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\bin\Debug\net9.0\HagridProjektTeil2.deps.json
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\bin\Debug\net9.0\HagridProjektTeil2.runtimeconfig.json
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\bin\Debug\net9.0\HagridProjektTeil2.dll
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\bin\Debug\net9.0\HagridProjektTeil2.pdb
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\obj\Debug\net9.0\HagridProjektTeil2.dll
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\obj\Debug\net9.0\refint\HagridProjektTeil2.dll
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\obj\Debug\net9.0\HagridProjektTeil2.pdb
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\obj\Debug\net9.0\HagridProjektTeil2.genruntimeconfig.cache
+C:\Users\pb-00-jasagn1\HagridProjektTeil2\obj\Debug\net9.0\ref\HagridProjektTeil2.dll
